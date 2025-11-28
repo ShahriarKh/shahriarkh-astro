@@ -30,25 +30,34 @@ body {
   background-image: url("../assets/noise.svg");
 }
 
+main {
+  min-height: calc(100vh - 64px); /* 64 is header size */
+}
+
 /* font */
-/* 
+
 @font-face {
   font-family: "balsamiq sans";
-  src: url("/public/BalsamiqSans-Regular.ttf");
+  src: url("/BalsamiqSans-Regular.ttf");
   font-weight: normal;
 }
 
 @font-face {
   font-family: "balsamiq sans";
-  src: url("/public/BalsamiqSans-Bold.ttf");
+  src: url("/BalsamiqSans-Bold.ttf");
   font-weight: bold;
-} */
+}
+
+@font-face {
+  font-family: "futurahand";
+  src: url("/FuturaHandwritten.ttf");
+}
 
 /* 
 futura for elements,
-fredoka for articles
+balsamiq for long texts
 */
 
 * {
-  font-family: "futurahandwritten";
+  font-family: "futurahand";
 }
