@@ -1,0 +1,26 @@
+.footer {
+  display: grid;
+  background-color: white;
+  background-image: url("../assets/noise.svg");
+  color: black;
+  min-height: 64px;
+}
+
+.social {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.social a {
+  color: black;
+  font-weight: 600;
+  display: block;
+  padding: 4px 8px;
+
+  &:hover {
+    background-color: #ffca68;
+  }
+}
