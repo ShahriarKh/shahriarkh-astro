@@ -1,0 +1,9 @@
+---
+const { title, image, text, year } = Astro.props;
+import css from "./TimelineItem.module.css";
+---
+
+<div class=`${css.box} doodle-border`>
+  <p class={css.title}>{title}</p>
+  <p class={css.text}>{text}</p>
+</div>

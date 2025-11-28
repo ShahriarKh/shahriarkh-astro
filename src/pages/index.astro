@@ -1,7 +1,71 @@
 ---
+import TimelineItem from "../components/TimelineItem.astro";
 import Layout from "../layouts/Layout.astro";
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import css from "./Home.module.css";
 ---
 
-<Layout> Welcome to my virtual space. </Layout>
+<Layout>
+  <section class={css.intro}>
+    <h1>Shahriar Khalvati</h1>
+    <span class={css.light}></span>
+    <h2>
+      <span class={css.dev}>Developer by Profession</span>, <span
+        class={css.artist}
+      >
+        Artist by Passion</span
+      >
+    </h2>
+  </section>
+  <section class={css.timeline}>
+    <div class={css.items}>
+      <TimelineItem
+        title="salam"
+        text="Lorem Ipsum dolor sit amet, bloom kar lazum choyl"
+      />
+      <TimelineItem
+        title="I started Penis"
+        text="Lorem Ipsum dolor sit amet, bloom kar lazum choyl"
+      />
+      <TimelineItem
+        title="Investing in Choyl"
+        text="Lorem Ipsum dolor sit amet, bloom kar lazum choyl"
+      />
+      <TimelineItem
+        title="WELCOME 2000"
+        text="Lorem Ipsum dolor sit amet, bloom kar lazum choyl"
+      />
+      <TimelineItem
+        title="salam"
+        text="Lorem Ipsum dolor sit amet, bloom kar lazum choyl"
+      />
+    </div>
+  </section>
+
+  <section class=`${css.artwork}`>
+    <h2>Artworks</h2>
+    <div class={css.carousel}>
+      <img class="doodle-border" src="/dogg.png" height="280px" width="280px" />
+      <!-- <img class="doodle-border" src="/dogg.png" height="280px" width="280px" /> -->
+      <img
+        class="doodle-border"
+        src="/images.jpg"
+        height="280px"
+        width="280px"
+      />
+      <img class="doodle-border" src="/dogg.png" height="280px" width="280px" />
+      <img
+        class="doodle-border"
+        src="/2images.jpg"
+        height="280px"
+        width="280px"
+      />
+    </div>
+    <p>
+      See all <a href="/art">here</a>, or follow me on <a
+        href="https://instagram.com/shahriar_kh">Instagram</a
+      >
+    </p>
+  </section>
+</Layout>
