@@ -17,14 +17,18 @@
 }
 
 .artist {
-  background: linear-gradient(
+  background: #ffca68;
+  padding: 0 8px;
+  color: black;
+  font-weight: 600;
+  /* background: linear-gradient(
     to right,
     hsl(0, 100%, 67%) 10%,
     hsl(60, 100%, 67%) 60%,
     hsl(225, 100%, 67%) 80%
   );
   background-clip: text;
-  -webkit-text-fill-color: transparent;
+  -webkit-text-fill-color: transparent; */
 }
 
 .dev {

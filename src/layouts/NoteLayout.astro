@@ -10,7 +10,7 @@ import css from "./NoteLayout.module.css";
 </head>
 
 <Layout>
-  <main class=`${css.main}`>
+  <div class=`${css.article}`>
     <article class=`${css.note} doodle-border`>
       {image && <img class=`${css.image} doodle-border` src={image} />}
       <h1 class={css.title}>{title}</h1>
@@ -19,7 +19,7 @@ import css from "./NoteLayout.module.css";
       </div> -->
       <slot />
     </article>
-  </main>
+  </div>
 </Layout>
 <!-- 
 <style
