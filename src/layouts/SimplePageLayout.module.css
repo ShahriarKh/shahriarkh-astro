@@ -1,0 +1,17 @@
+.layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 24px 10%;
+}
+
+ul {
+  li {
+    margin-top: 8px;
+  }
+}
+
+h2 {
+  margin-top: 24px;
+}

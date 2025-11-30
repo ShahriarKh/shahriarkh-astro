@@ -1,0 +1,18 @@
+---
+import Layout from "./Layout.astro";
+const props = Astro.props;
+// const { title, description, image, tags } = frontmatter;
+import css from "./SimplePageLayout.module.css";
+---
+
+<head>
+  <title>{props.title} - Shahriar</title>
+</head>
+
+<Layout>
+  <div class={css.layout}>
+    <h1>{props.title}</h1>
+    <slot />
+  </div>
+</Layout>
+
