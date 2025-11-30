@@ -1,5 +1,5 @@
 .header {
-  height: 64px;
+  min-height: 64px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -11,8 +11,10 @@
 
 .nav {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 16px;
+  padding: 16px;
 }
 
 .link {
@@ -32,10 +34,16 @@
   /* background-color: hsl(270, 0%, 5%); */
 
   &:hover {
-    color: gray;
+    color: var(--yellow);
     /* background-color: hsl(270, 0%, 10%); */
     /* color: red; */
 
     /* add underline marker effect */
+  }
+}
+
+@media (max-width: 480px) {
+  .link {
+    width: 64px;
   }
 }

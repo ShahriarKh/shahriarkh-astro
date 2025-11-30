@@ -2,16 +2,15 @@
 import css from "./Footer.module.css";
 ---
 
-<footer class={`${css.footer}`}>
+<footer class={`${css.footer} doodle-border`}>
   <div class={css.social}>
-    Find me on:
-
+    <span>Find me on:</span>
     <a href="https://github.com/shahriarkh" rel="noopener noreferrer" target="_blank">GitHub.com/ShahriarKh</a>
-    <span>|</span>
+    <span class={css.separator}>|</span>
     <a href="https://linkedin.com/in/shahriarkh" rel="noopener noreferrer" target="_blank">Linkedin @Shahriarkh</a>
-    <span>|</span>
+    <span class={css.separator}>|</span>
     <a href="https://instagram.com/shahriar_kh" rel="noopener noreferrer" target="_blank">Instagram @Shahriar_Kh</a>
-    <span>|</span>
+    <span class={css.separator}>|</span>
     <a href="https://youtube.com/shahriarkh" rel="noopener noreferrer" target="_blank">YouTube @ShahriarKh</a>
   </div>
 </footer>

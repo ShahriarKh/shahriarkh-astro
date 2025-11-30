@@ -2,8 +2,16 @@
   display: grid;
   background-color: white;
   background-image: url("../assets/noise.svg");
+  background-blend-mode: exclusion;
   color: black;
   min-height: 64px;
+  padding: 8px 32px 24px;
+
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 0;
+  /* border-inse */
+  border-image-outset: 4px;
 }
 
 .social {
@@ -11,7 +19,20 @@
   flex-direction: row;
   justify-content: center;
   align-items: center;
-  gap: 16px;
+  column-gap: 16px;
+  row-gap: 8px;
+
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .social {
+    flex-direction: column;
+  }
+
+  .separator {
+    display: none;
+  }
 }
 
 .social a {
@@ -21,6 +42,6 @@
   padding: 4px 8px;
 
   &:hover {
-    background-color: #ffca68;
+    background-color: var(--yellow);
   }
 }
