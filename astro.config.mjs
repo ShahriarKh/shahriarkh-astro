@@ -5,6 +5,9 @@ import expressiveCode from "astro-expressive-code";
 
 // https://astro.build/config
 export default defineConfig({
+  devToolbar: {
+    enabled: false,
+  },
   integrations: [
     expressiveCode({
       themes: ["github-dark-default"],
