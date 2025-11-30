@@ -6,7 +6,9 @@
   padding: 24px 10%;
 }
 
+/* move these somewhere else later */
 ul {
+  list-style-type: "* ";
   li {
     margin-top: 8px;
   }

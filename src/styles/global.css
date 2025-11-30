@@ -46,6 +46,11 @@ main {
 
 a {
   text-decoration: none;
+  color: gray;
+
+  &:hover {
+    color: var(--yellow);
+  }
 }
 
 /* font */
@@ -75,3 +80,13 @@ balsamiq for long texts
 * {
   font-family: "futurahand", cursive;
 }
+
+/* .link {
+  border-left-width: 0;
+  border-right-width: 0;
+}
+
+.link:hover {
+  border-bottom: 8px !important;
+  border-image-width: 0 0 8px 0;
+} */
