@@ -1,6 +1,8 @@
 /* vars */
 :root {
   --yellow: hsl(39, 100%, 70%);
+  --blue: hsl(210, 100%, 70%);
+  --blue-bright: hsl(210, 100%, 80%);
 }
 
 /* reset */
@@ -20,12 +22,13 @@ body {
 /* styles */
 
 html {
-  /* font-size: 18px; */
+  font-size: 17px;
   color-scheme: dark;
 }
 
 body {
-  background-color: hsl(270, 0%, 7%);
+  /* background-color: hsl(270, 0%, 7%); */
+  background-color: black;
   min-height: 100vh;
   color: white;
   background-image: url("../assets/noise.svg");
@@ -46,30 +49,42 @@ main {
 
 a {
   text-decoration: none;
-  color: gray;
+  color: var(--blue);
+  /* transition: all 0.1s;
+  text-decoration-color: transparent;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1.6px;
+  text-decoration-style: wavy; */
+  /* text-decoration-skip-ink: none; */
 
   &:hover {
-    color: var(--yellow);
+    color: var(--blue-bright);
+    /* text-decoration-color: var(--blue-mute); */
   }
 }
 
 /* font */
 
-@font-face {
+/* @font-face {
   font-family: "balsamiq sans";
   src: url("/BalsamiqSans-Regular.ttf");
   font-weight: normal;
-}
+} */
 
-@font-face {
+/* @font-face {
   font-family: "balsamiq sans";
   src: url("/BalsamiqSans-Bold.ttf");
-  font-weight: bold;
-}
-
+  font-weight: bold; */
+/* } */
+/* 
 @font-face {
   font-family: "futurahand";
   src: url("/FuturaHandwritten.ttf");
+} */
+
+@font-face {
+  font-family: "fredoka";
+  src: url("/fredoka.ttf");
 }
 
 /* 
@@ -78,7 +93,7 @@ balsamiq for long texts
 */
 
 * {
-  font-family: "futurahand", cursive;
+  font-family: "fredoka", cursive;
 }
 
 /* .link {

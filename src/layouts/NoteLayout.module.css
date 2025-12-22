@@ -18,14 +18,15 @@
   strong,
   em,
   mark {
-    font-family: "balsamiq sans";
+    /* font-family: "balsamiq sans"; */
     color: #212121;
   }
 
   p {
-    font-variation-settings: "wght" 400;
+    font-variation-settings: "wght" 500;
     font-weight: 400;
     line-height: 1.6;
+    font-size: 1rem;
   }
 
   strong {
@@ -58,12 +59,13 @@
 }
 
 .title {
-  font-family: "balsamiq sans";
+  /* font-family: "balsamiq sans"; */
   font-size: 1.92em;
   margin-top: 16px;
   text-align: center;
   font-variation-settings: "wght" 625;
   font-weight: 625;
+  font-size: 1.8rem;
   color: #212121;
 }
 
