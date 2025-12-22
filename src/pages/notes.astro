@@ -1,12 +1,19 @@
 ---
 import PageLayout from "../layouts/SimplePageLayout.astro";
-const notes = Object.values(import.meta.glob('./notes/*.md', { eager: true }));
+import { getCollection } from "astro:content";
 
-console.log(notes);
+const notes = await getCollection("notes");
+// , ({ data }) => data.draft !== true);
 ---
 
 <PageLayout title="Notes">
   <ul>
-      {notes.map((note) => (<li><a href={`${note.url}`}>{note.frontmatter.title}</a></li>))}
+    {
+      notes.map((note) => (
+        <li>
+          <a href={`/notes/${note.data.slug}`}>{note.data.title}</a>
+        </li>
+      ))
+    }
   </ul>
 </PageLayout>

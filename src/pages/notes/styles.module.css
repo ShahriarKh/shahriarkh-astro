@@ -1,0 +1,49 @@
+.note {
+  border-image-outset: 3px !important;
+  border-radius: 4px;
+
+  width: 90%;
+  max-width: 80ch;
+  margin: 64px auto;
+}
+
+.article {
+  padding: 32px 40px;
+}
+
+.title {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-variation-settings: "wght" 625;
+  font-weight: 625;
+  color: #212121;
+}
+
+.tags {
+  /* background-color: red; */
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.tag {
+  background-color: hsl(270, 5%, 90%);
+  padding: 0 4px;
+  color: hsl(270, 5%, 30%);
+  border-width: 5px;
+}
+
+.image {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 320px;
+  width: calc(100% + 20px);
+  margin-left: -10px; /* = doodle border size */
+  margin-top: -10px;
+  border-radius: 5px 5px 0 0;
+  border-bottom: solid 3px #3c3c3c;
+  background-color: #3c3c3c;
+}

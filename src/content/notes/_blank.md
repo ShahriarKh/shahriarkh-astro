@@ -1,6 +1,6 @@
 ---
-title: "Blank"
-layout: "../../layouts/NoteLayout.astro"
+title: Blankk
+slug: blank
 tags: []
 ---
 

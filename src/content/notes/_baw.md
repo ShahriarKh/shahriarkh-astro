@@ -1,6 +1,6 @@
 ---
-title: "Installing jdbc_fdw extension in Postgres 16"
-layout: "../../layouts/NoteLayout.astro"
+title: Installing jdbc_fdw extension in Postgres 16
+slug: baw
 image: "/public/image.jpg"
 tags: ["docker", "postgres", "databases"]
 ---

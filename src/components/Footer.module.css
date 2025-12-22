@@ -1,12 +1,8 @@
 .footer {
   display: grid;
-  background-color: white;
-  background-image: url("../assets/noise.svg");
-  background-blend-mode: exclusion;
   color: black;
   min-height: 64px;
   padding: 8px 32px 24px;
-
   border-left: 0;
   border-right: 0;
   border-bottom: 0;

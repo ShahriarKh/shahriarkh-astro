@@ -1,0 +1,38 @@
+---
+import { getCollection, render } from "astro:content";
+import css from "./styles.module.css";
+import Layout from "../../layouts/Layout.astro";
+
+export async function getStaticPaths() {
+  const notes = await getCollection("notes");
+  return notes.map((note) => ({
+    params: { id: note.id },
+    props: { note },
+  }));
+}
+
+const { note } = Astro.props;
+const { Content } = await render(note);
+const { image, title, tags } = note.data;
+---
+
+<!-- add meta title -->
+<Layout>
+  <div class=`doodle-border ${css.note} text speckled-white`>
+    {
+      image && (
+        <div
+          class={`${css.image}`}
+          style={{ "background-image": `url(${image})` }}
+        />
+      )
+    }
+    <article class=`${css.article}`>
+      <h1 class={css.title}>{title}</h1>
+      <Content />
+    </article>
+    <!-- <div class={css.tags}>
+        {tags.map((tag: string) => <span class=`${css.tag} doodle-border`>#{tag}</span>)}
+      </div> -->
+  </div>
+</Layout>

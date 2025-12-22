@@ -4,6 +4,9 @@
   justify-content: center;
   flex-direction: column;
   padding: 24px 10%;
+  width: 90%;
+  max-width: 120ch;
+  margin: auto;
 }
 
 /* move these somewhere else later */
@@ -14,6 +17,11 @@ ul {
   }
 }
 
-h2 {
-  margin-top: 24px;
+h1 {
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+p {
+  line-height: 1.5;
 }

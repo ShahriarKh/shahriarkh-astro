@@ -1,13 +1,13 @@
 {
   "files.exclude": {
-    "**/.trunk/*actions/": false,
-    "**/.trunk/*logs/": false,
-    "**/.trunk/*notifications/": false,
-    "**/.trunk/*out/": false,
-    "**/.trunk/*plugins/": false,
-    "node_modules": false,
-    ".vscode": false,
-    ".gitignore": false,
-    "package-lock.json": false
+    "**/.trunk/*actions/": true,
+    "**/.trunk/*logs/": true,
+    "**/.trunk/*notifications/": true,
+    "**/.trunk/*out/": true,
+    "**/.trunk/*plugins/": true,
+    "node_modules": true,
+    ".vscode": true,
+    ".gitignore": true,
+    "package-lock.json": true
   }
 }
