@@ -1,0 +1,12 @@
+---
+import PageLayout from "../layouts/SimplePageLayout.astro";
+const notes = Object.values(import.meta.glob('./notes/*.md', { eager: true }));
+
+console.log(notes);
+---
+
+<PageLayout title="Notes">
+  <ul>
+      {notes.map((note) => (<li><a href={`${note.url}`}>{note.frontmatter.title}</a></li>))}
+  </ul>
+</PageLayout>
