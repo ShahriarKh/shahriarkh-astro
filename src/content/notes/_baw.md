@@ -3,6 +3,7 @@ title: Installing jdbc_fdw extension in Postgres 16
 slug: baw
 image: "/public/image.jpg"
 tags: ["docker", "postgres", "databases"]
+draft: true
 ---
 
 Hello, are you choyling?
@@ -10,7 +11,7 @@ THis is some **bold** text, and this is in _italic_.
 
 Chlorophyll is located in the thylakoid membrane of the chloroplast and it is composed of an apoprotein along with several ligands, the most important of which are chlorophylls a and b. In the autumn, this complex is broken down. Chlorophyll degradation is thought to occur first. Research suggests that the beginning of chlorophyll degradation is catalyzed by chlorophyll b reductase, which reduces chlorophyll b to 7‑hydroxymethyl chlorophyll a, which is then reduced to chlorophyll a.[7] This is believed to destabilize the complex, at which point breakdown of the apoprotein occurs. An important enzyme in the breakdown of the apoprotein is FtsH6, which belongs to the FtsH family of proteases.[8]
 
-```bash title="bbb.tsx" {1, 6-7}
+```js title="bbb.tsx" {1, 6-7}
 salam = 12
 
 for bbb in range():
