@@ -6,7 +6,6 @@
   border-left: 0;
   border-right: 0;
   border-bottom: 0;
-  /* border-inse */
   border-image-outset: 4px;
 }
 
@@ -33,11 +32,7 @@
 
 .social a {
   color: black;
-  font-weight: 600;
+  font-weight: 500;
   display: block;
   padding: 4px 8px;
-
-  &:hover {
-    background-color: var(--yellow);
-  }
 }
