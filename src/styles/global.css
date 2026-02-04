@@ -71,6 +71,18 @@ main {
   src: url("/fonts/NotoEmoji-VariableFont_wght.ttf");
 }
 
+@font-face {
+  font-family: "devicon";
+  src: url("/fonts/devicon.eot?qd25fp");
+  src: url("/fonts/devicon.eot?qd25fp#iefix") format("embedded-opentype"),
+    url("/fonts/devicon.ttf?qd25fp") format("truetype"),
+    url("/fonts/devicon.woff?qd25fp") format("woff"),
+    url("/fonts/devicon.svg?qd25fp#devicon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
 * {
   font-family: "fredoka", "noto emoji";
 }
