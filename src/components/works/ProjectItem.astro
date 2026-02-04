@@ -1,0 +1,24 @@
+---
+import css from "./ProjectItem.module.css";
+
+interface Props {
+  title: string;
+  links: {
+    href: string;
+    label: string;
+  }[];
+}
+
+const { title, links } = Astro.props;
+---
+
+<li class={css.item}>
+  <span>{title}</span>
+  {
+    links.map((link) => (
+      <a class={css.link} href={link.href} target="_blank">
+        [{link.label}]
+      </a>
+    ))
+  }
+</li>

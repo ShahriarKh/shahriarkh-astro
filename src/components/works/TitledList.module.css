@@ -1,0 +1,17 @@
+.container {
+  margin-bottom: 56px;
+  width: 540px;
+  max-width: 100%;
+}
+
+.title {
+  font-weight: 500;
+  margin-bottom: 16px;
+  border-left: 0 !important;
+  border-right: 0 !important;
+  border-top: 0 !important;
+  width: max-content;
+  padding-right: 24px; /* for border */
+  max-width: 100%;
+  /* color: gray; */
+}

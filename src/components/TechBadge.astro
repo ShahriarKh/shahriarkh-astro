@@ -1,0 +1,10 @@
+---
+import css from "./TechBadge.module.css";
+
+const { icon, label } = Astro.props;
+---
+
+<div class={css.badge + " doodle-border"}>
+  <i class={css.icon + ` devicon-${icon}`}></i>
+  <span class={css.label}>{label}</span>
+</div>

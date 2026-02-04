@@ -1,23 +1,80 @@
 ---
+import CareerItem from "../components/works/CareerItem.astro";
+import ProjectItem from "../components/works/ProjectItem.astro";
+import TitledList from "../components/works/TitledList.astro";
+import TechBadge from "../components/TechBadge.astro";
 import PageLayout from "../layouts/SimplePageLayout.astro";
 ---
 
 <PageLayout title="Works">
-  <h2>Open-source Projects</h2>
-  <ul>
-    <li>🥪 Twemoji Cheatsheet <a  href="https://
-twemoji-cheatsheet.vercel.app ">
-twemoji-cheatsheet.vercel.app</a>
-    </li>
-    <li>
-      🗺️ Strapi Content-Type Explorer <a  href="https://github.com/ShahriarKh/strapi-content-type-explorer">GitHub Repo</a>
-    </li>
-    <li>🎨 Strapi Admin Tailwind Theme <a  href="https://github.com/ShahriarKh/strapi-admin-tailwind-theme">GitHub Repo</a>
-      </li>
-      <li>👾 Dunjen Game <a  href="
-https://dunjen.vercel.app">
-dunjen.vercel.app</a></li>
-  </ul>
+  <TitledList title="Open-Source Projects">
+    <ul>
+      <ProjectItem
+        title="🥪 Twemoji Cheatsheet"
+        links={[
+          {
+            href: "https://twemoji-cheatsheet.vercel.app",
+            label: "Website",
+          },
+        ]}
+      />
+      <ProjectItem
+        title="🗺︎ Strapi Content-Type Explorer"
+        links={[
+          {
+            href: "https://github.com/ShahriarKh/strapi-content-type-explorer",
+            label: "GitHub",
+          },
+        ]}
+      />
+      <ProjectItem
+        title="🎨 Strapi Admin Tailwind Theme"
+        links={[
+          {
+            href: "https://github.com/ShahriarKh/strapi-admin-tailwind-theme",
+            label: "GitHub",
+          },
+        ]}
+      />
+      <ProjectItem
+        title="👾 Dunjen Game"
+        links={[{ href: "https://dunjen.vercel.app", label: "Website" }]}
+      />
+    </ul>
+  </TitledList>
 
-  <!-- <h2>Career</h2> -->
+  <TitledList title="Career">
+    <CareerItem company="Omransara" role="CTO" duration="2021 - Now">
+      <Fragment slot="badges">
+        <TechBadge icon="nextjs-plain" label="Next.js" />
+        <TechBadge icon="wordpress-plain" label="WordPress" />
+        <TechBadge icon="strapi-plain" label="Strapi" />
+        <TechBadge icon="microsoftsqlserver-plain" label="SQL Server" />
+        <TechBadge icon="mariadb-plain" label="mariadb" />
+        <TechBadge icon="reactrouter-plain" label="React Router" />
+        <TechBadge icon="nestjs-plain" label="NestJS" />
+        <TechBadge icon="docker-plain" label="Docker" />
+        & a bunch of other things...
+      </Fragment>
+    </CareerItem>
+    <CareerItem
+      company="Xoul.ai"
+      role="Frontend Developer"
+      duration="2023 - 2024"
+    >
+      <Fragment slot="badges">
+        <TechBadge icon="nextjs-plain" label="Next.js" />
+      </Fragment>
+    </CareerItem>
+    <CareerItem
+      company="Livecart"
+      role="Frontend Developer & UI/UX Designer"
+      duration="2021 - 2023"
+    >
+      <Fragment slot="badges">
+        <TechBadge icon="nextjs-plain" label="Next.js" />
+        <TechBadge icon="figma-plain" label="Figma" />
+      </Fragment>
+    </CareerItem>
+  </TitledList>
 </PageLayout>

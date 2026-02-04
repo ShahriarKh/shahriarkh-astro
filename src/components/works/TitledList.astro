@@ -1,0 +1,14 @@
+---
+import css from "./TitledList.module.css";
+
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<div class={css.container}>
+  <h2 class={"doodle-border " + css.title}>{title}</h2>
+  <slot />
+</div>

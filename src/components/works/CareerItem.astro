@@ -1,0 +1,22 @@
+---
+import css from "./CareerItem.module.css";
+
+interface Props {
+  company: string;
+  role: string;
+  duration: string;
+  description?: string;
+}
+
+const { company, role, duration, description } = Astro.props;
+---
+
+<div class={css.box + " doodle-border"}>
+  <h3 class={css.company}>{company}</h3>
+  <h4 class={css.role}>{role}</h4>
+  <span class={css.duration}>{duration}</span>
+  <!-- <p class={css.description}>{description}</p> -->
+  <div class={css.badges}>
+    <slot name="badges" />
+  </div>
+</div>
