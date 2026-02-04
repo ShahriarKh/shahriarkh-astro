@@ -1,6 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import css from "../components/Homepage/Home.module.css";
+import css from "../components/index.module.css";
 ---
 
 <Layout>
@@ -9,7 +9,7 @@ import css from "../components/Homepage/Home.module.css";
     <!-- <span class={css.light}></span> -->
     <h2>
       <span class={css.dev}>Developer by Profession,</span>
-      <span class={css.artist}>Artist by Passion</span>
+      <span class={css.artist + " highlight"}>Artist by Passion</span>
     </h2>
   </section>
 </Layout>

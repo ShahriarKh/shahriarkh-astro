@@ -3,25 +3,26 @@
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  padding: 24px 10%;
-  width: 90%;
+  padding: 40px 10%;
+  width: 100%;
   max-width: 120ch;
   margin: auto;
 }
 
-/* move these somewhere else later */
+/* move these somewhere else later
 ul {
   list-style-type: "* ";
   li {
     margin-top: 8px;
   }
-}
+} */
 
 h1 {
   font-weight: 500;
-  margin-bottom: 16px;
+  font-size: 2.6rem;
+  margin-bottom: 3rem;
 }
 
-p {
+/* p {
   line-height: 1.5;
-}
+} */
