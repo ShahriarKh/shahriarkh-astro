@@ -14,6 +14,10 @@ export async function getStaticPaths() {
 const { note } = Astro.props;
 const { Content } = await render(note);
 const { image, title, tags } = note.data;
+
+// <!-- <div class={css.tags}>
+//     {tags.map((tag: string) => <span class=`${css.tag} doodle-border`>#{tag}</span>)}
+//   </div> -->
 ---
 
 <!-- add meta title -->
@@ -34,8 +38,5 @@ const { image, title, tags } = note.data;
       <h1 class={css.title}>{title}</h1>
       <Content />
     </article>
-    <!-- <div class={css.tags}>
-        {tags.map((tag: string) => <span class=`${css.tag} doodle-border`>#{tag}</span>)}
-      </div> -->
   </div>
 </Layout>

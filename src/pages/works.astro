@@ -13,6 +13,41 @@ import PageLayout from "../layouts/SimplePageLayout.astro";
 <title>Shahriar's Works</title>
 
 <PageLayout title="Works">
+  <TitledList title="Career">
+    <CareerItem company="Omransara" role="CTO" duration="2021 - Now">
+      <Fragment slot="badges">
+        <TechBadge icon="nextjs-plain" label="Next.js" />
+        <TechBadge icon="wordpress-plain" label="WordPress" />
+        <TechBadge icon="strapi-plain" label="Strapi" />
+        <TechBadge icon="microsoftsqlserver-plain" label="SQL Server" />
+        <TechBadge icon="mariadb-plain" label="mariadb" />
+        <TechBadge icon="reactrouter-plain" label="React Router" />
+        <TechBadge icon="nestjs-plain" label="NestJS" />
+        <TechBadge icon="docker-plain" label="Docker" />
+        & a bunch of other things...
+      </Fragment>
+    </CareerItem>
+    <CareerItem
+      company="Xoul.ai"
+      role="Frontend Developer"
+      duration="2023 - 2024"
+    >
+      <Fragment slot="badges">
+        <TechBadge icon="nextjs-plain" label="Next.js" />
+      </Fragment>
+    </CareerItem>
+    <CareerItem
+      company="Livecart"
+      role="Frontend Developer & UI/UX Designer"
+      duration="2021 - 2023"
+    >
+      <Fragment slot="badges">
+        <TechBadge icon="nextjs-plain" label="Next.js" />
+        <TechBadge icon="figma-plain" label="Figma" />
+      </Fragment>
+    </CareerItem>
+  </TitledList>
+
   <TitledList title="Open-Source Projects">
     <ul>
       <ProjectItem
@@ -47,40 +82,5 @@ import PageLayout from "../layouts/SimplePageLayout.astro";
         links={[{ href: "https://dunjen.vercel.app", label: "Website" }]}
       />
     </ul>
-  </TitledList>
-
-  <TitledList title="Career">
-    <CareerItem company="Omransara" role="CTO" duration="2021 - Now">
-      <Fragment slot="badges">
-        <TechBadge icon="nextjs-plain" label="Next.js" />
-        <TechBadge icon="wordpress-plain" label="WordPress" />
-        <TechBadge icon="strapi-plain" label="Strapi" />
-        <TechBadge icon="microsoftsqlserver-plain" label="SQL Server" />
-        <TechBadge icon="mariadb-plain" label="mariadb" />
-        <TechBadge icon="reactrouter-plain" label="React Router" />
-        <TechBadge icon="nestjs-plain" label="NestJS" />
-        <TechBadge icon="docker-plain" label="Docker" />
-        & a bunch of other things...
-      </Fragment>
-    </CareerItem>
-    <CareerItem
-      company="Xoul.ai"
-      role="Frontend Developer"
-      duration="2023 - 2024"
-    >
-      <Fragment slot="badges">
-        <TechBadge icon="nextjs-plain" label="Next.js" />
-      </Fragment>
-    </CareerItem>
-    <CareerItem
-      company="Livecart"
-      role="Frontend Developer & UI/UX Designer"
-      duration="2021 - 2023"
-    >
-      <Fragment slot="badges">
-        <TechBadge icon="nextjs-plain" label="Next.js" />
-        <TechBadge icon="figma-plain" label="Figma" />
-      </Fragment>
-    </CareerItem>
   </TitledList>
 </PageLayout>

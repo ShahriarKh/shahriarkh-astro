@@ -1,0 +1,15 @@
+.text {
+  width: 540px;
+  max-width: 90%;
+
+  a {
+    /* border-bottom: dotted 3px; */
+    color: gray;
+    transition: all 0.2s;
+  }
+
+  a:hover {
+    color: white;
+    text-shadow: 0 0 16px white;
+  }
+}

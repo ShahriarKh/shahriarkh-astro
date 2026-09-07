@@ -1,6 +1,7 @@
 ---
 // import ImageTiles from "../components/art/ImageTiles.astro";
 import PageLayout from "../layouts/SimplePageLayout.astro";
+import css from "../layouts/Art.module.css";
 
 // const images = import.meta.glob("/src/assets/gallery/*.{jpg,png,webp}", {
 // eager: true,
@@ -10,14 +11,17 @@ import PageLayout from "../layouts/SimplePageLayout.astro";
 <title>Shahriar's Art</title>
 
 <PageLayout title="Art">
-  <p style="width: 540px">
-    Take a look at my <a
+  <p class={css.text}>
+    Take a look at my{" "}
+    <a
       href="https://instagram.com/shahriar_kh"
       target="_blank"
-      rel="noopener noreferrer">Instagram page</a
-    > for some drawings,<br /> or my <a href="https://youtube.com/shahriarkh"
-      >YouTube Channel</a
+      rel="noopener noreferrer"
     >
+      Instagram page
+    </a>{" "}
+    for some drawings,<br /> or my{" "}
+    <a href="https://youtube.com/shahriarkh">YouTube Channel</a>
     {" "}where some of my old stop-motion animations (brickfilms) are uploaded.
   </p>
 
