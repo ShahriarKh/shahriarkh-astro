@@ -1,5 +1,5 @@
 import { defineCollection } from "astro:content";
-import { glob, file } from "astro/loaders";
+import { glob } from "astro/loaders";
 import { z } from "astro/zod";
 
 const notes = defineCollection({
@@ -12,6 +12,8 @@ const notes = defineCollection({
     slug: z.string(),
     image: z.string().optional(),
     tags: z.array(z.string()).optional(),
+    summary: z.string().optional(),
+    order: z.number(),
     // draft: z.boolean().default(false),
   }),
 });
