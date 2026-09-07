@@ -1,11 +1,16 @@
 ---
+// import ImageTiles from "../components/art/ImageTiles.astro";
 import PageLayout from "../layouts/SimplePageLayout.astro";
+
+// const images = import.meta.glob("/src/assets/gallery/*.{jpg,png,webp}", {
+// eager: true,
+// });
 ---
 
 <title>Shahriar's Art</title>
 
 <PageLayout title="Art">
-  <p>
+  <p style="width: 540px">
     Take a look at my <a
       href="https://instagram.com/shahriar_kh"
       target="_blank"
@@ -13,6 +18,8 @@ import PageLayout from "../layouts/SimplePageLayout.astro";
     > for some drawings,<br /> or my <a href="https://youtube.com/shahriarkh"
       >YouTube Channel</a
     >
-    where some of my old stop-motion animations (brickfilms) are uploaded.
+    {" "}where some of my old stop-motion animations (brickfilms) are uploaded.
   </p>
+
+  <!-- <ImageTiles items={[]} /> -->
 </PageLayout>

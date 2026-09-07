@@ -1,23 +1,30 @@
 ---
+import NoteCard from "../components/NoteCard/NoteCard.astro";
 import PageLayout from "../layouts/SimplePageLayout.astro";
 import { getCollection } from "astro:content";
 
 const notes = await getCollection("notes");
+notes.sort((a, b) => b.data.order - a.data.order);
 // , ({ data }) => data.draft !== true);
+
+// I have a bunch of drafts that I haven't published yet. <br />
+// Please check back later... 🐒
 ---
 
 <title>Shahriar's Notes</title>
 
 <PageLayout title="Notes">
-  <!-- <ul>
+  <ul style="list-style-type: none;">
     {
       notes.map((note) => (
         <li>
-          <a href={`/notes/${note.data.slug}`}>{note.data.title}</a>
+          <NoteCard
+            slug={note.data.slug}
+            title={note.data.title}
+            summary={note.data.summary}
+          />
         </li>
       ))
     }
-  </ul> -->
-  I have a bunch of drafts that I haven't published yet. <br />
-  Please check back later... 🐒
+  </ul>
 </PageLayout>

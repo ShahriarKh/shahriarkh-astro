@@ -1,0 +1,38 @@
+.box {
+  padding: 8px 12px;
+  border-width: 8px;
+  border-image-outset: 2px !important;
+  width: 540px;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: unset;
+    text-shadow: unset;
+
+    .title {
+      text-shadow: 0 0 0.5rem white;
+    }
+    .summary {
+      text-shadow: 0 0 0.3rem white;
+    }
+  }
+
+  margin-bottom: 16px;
+}
+
+.title {
+  font-weight: 500;
+  font-size: 1.1rem;
+  color: white;
+}
+
+.summary {
+  margin-top: 8px;
+  font-size: 1rem;
+}
+
+.title,
+.box,
+.summary {
+  transition: all 0.2s;
+}
