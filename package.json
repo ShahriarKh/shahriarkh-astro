@@ -9,8 +9,11 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^5.16.6",
-    "astro-expressive-code": "^0.40.2",
+    "astro": "^7.3.1",
+    "astro-expressive-code": "^0.44.2",
     "doodle.css": "^0.0.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
   }
 }
