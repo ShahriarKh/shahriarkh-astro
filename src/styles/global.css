@@ -68,6 +68,8 @@ main {
 @font-face {
   font-family: "fredoka";
   src: url("/fonts/fredoka.ttf");
+  font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
