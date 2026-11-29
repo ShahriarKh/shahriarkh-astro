@@ -18,6 +18,7 @@
   box-sizing: border-box;
   padding: 0;
   margin: 0;
+  min-width: 0;
 }
 
 html {
@@ -94,8 +95,7 @@ main {
 }
 
 * {
-  font-family: "fredoka", "noto emoji";
-  min-width: 0;
+  font-family: "fredoka", "noto emoji", sans-serif;
 }
 
 a {
