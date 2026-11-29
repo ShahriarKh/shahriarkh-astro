@@ -67,7 +67,9 @@ main {
 
 @font-face {
   font-family: "fredoka";
-  src: url("/fonts/fredoka.ttf");
+  src:
+    url("/fonts/fredoka.woff2") format("woff2"),
+    url("/fonts/fredoka.ttf") format("truetype");
   font-style: normal;
   font-display: swap;
 }
@@ -77,7 +79,7 @@ main {
   src:
     url("/fonts/NotoEmoji.woff2") format("woff2"),
     url("/fonts/NotoEmoji.woff") format("woff"),
-    url("/fonts/NotoEmoji.ttf") format("ttf");
+    url("/fonts/NotoEmoji.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -88,12 +90,12 @@ main {
   src: url("/fonts/devicon.eot?qd25fp");
   src:
     url("/fonts/devicon.eot?qd25fp#iefix") format("embedded-opentype"),
-    url("/fonts/devicon.ttf?qd25fp") format("truetype"),
     url("/fonts/devicon.woff?qd25fp") format("woff"),
+    url("/fonts/devicon.ttf?qd25fp") format("truetype"),
     url("/fonts/devicon.svg?qd25fp#devicon") format("svg");
   font-weight: normal;
   font-style: normal;
-  font-display: fallback;
+  font-display: block;
 }
 
 * {
