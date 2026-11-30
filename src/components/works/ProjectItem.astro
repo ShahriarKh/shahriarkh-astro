@@ -13,7 +13,7 @@ const { title, links } = Astro.props;
 ---
 
 <li class={css.item}>
-  <span>{title}</span>
+  <span class={css.title}>{title}</span>
   {
     links.map((link) => (
       <a class={css.link} href={link.href} target="_blank">

@@ -7,6 +7,10 @@
   column-gap: 8px;
 }
 
+.title {
+  margin-right: auto;
+}
+
 .link {
   transition: all 0.2s;
   color: gray;
