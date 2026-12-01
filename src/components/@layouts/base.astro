@@ -1,23 +1,21 @@
 ---
-import "../../styles/global.css";
-import "../../styles/devicon.min.css";
+import "@/styles/global.css";
+import "@/styles/devicon.min.css";
 import "doodle.css/doodle.css";
 import Header from "../Header.astro";
 import Footer from "../Footer.astro";
 import { ClientRouter } from "astro:transitions";
+// import { AstroSeo } from "@lexingtonthemes/seo";
 ---
 
-<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow" />
-    <meta name="author" content="Shahriar Khalvati" />
+    <!-- <meta name="author" content="Shahriar Khalvati" /> -->
     <!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> -->
-    <!-- <meta name="generator" content={Astro.generator} /> -->
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <title>Shahriar Khalvati</title>
     <ClientRouter fallback="swap" />
   </head>
   <body class="speckled-black">

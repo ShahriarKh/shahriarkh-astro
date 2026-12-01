@@ -1,7 +1,8 @@
 ---
-import NoteCard from "../components/NoteCard/NoteCard.astro";
-import PageLayout from "../components/@layouts/page/page.astro";
+import NoteCard from "@/components/NoteCard/NoteCard.astro";
+import PageLayout from "@/components/@layouts/page/page.astro";
 import { getCollection } from "astro:content";
+import { AstroSeo } from "@lexingtonthemes/seo";
 
 const notes = await getCollection("notes");
 // notes.sort((a, b) => b.data.order - a.data.order);
@@ -11,7 +12,22 @@ const notes = await getCollection("notes");
 // Please check back later... 🐒
 ---
 
-<title>Shahriar's Notes</title>
+<AstroSeo
+  title="Shahriar's Notes"
+  canonical="https://shahriarkh.com/notes/"
+  jsonLd={{
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "@id": "https://shahriarkh.com/notes/#blog",
+    name: "Shahriar's Notes",
+    url: "https://shahriarkh.com/notes/",
+    author: {
+      "@type": "Person",
+      "@id": "https://shahriarkh.com/#person",
+    },
+    inLanguage: "en",
+  }}
+/>
 
 <PageLayout title="Notes">
   <ul style="list-style-type: none; width: 100%">

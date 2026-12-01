@@ -1,8 +1,9 @@
 ---
 import { getCollection, render } from "astro:content";
 
-import BaseLayout from "../../components/@layouts/base.astro";
+import BaseLayout from "@/components/@layouts/base.astro";
 import css from "./note.module.css";
+import { AstroSeo } from "@lexingtonthemes/seo";
 
 export async function getStaticPaths() {
   const notes = await getCollection("notes");
@@ -14,17 +15,42 @@ export async function getStaticPaths() {
 
 const { note } = Astro.props;
 const { Content } = await render(note);
-const { image, title, tags } = note.data;
+const { image, title, tags, slug, summary } = note.data;
 
 // <!-- <div class={css.tags}>
 //     {tags.map((tag: string) => <span class=`${css.tag} doodle-border`>#{tag}</span>)}
 //   </div> -->
+// <!-- ⁙ ▨ ◤ ⨕ -->
 ---
 
-<!-- add meta title -->
-<title>{title} ⊱ Shahriar's Notes</title>
+<AstroSeo
+  title={`${title} ⊱ Shahriar's Notes`}
+  description={summary}
+  jsonLd={{}}
+  canonical={`https://shahriarkh.com/notes/${slug}`}
+  openGraph={{
+    url: `https://shahriarkh.com/notes/${slug}`,
+    title: title,
+    description: summary,
+    site_name: "Shahriar's Notes",
+  }}
+  jsonLd={{
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: title,
+    description: summary,
+    author: {
+      "@type": "Person",
+      "@id": "https://shahriarkh.com/#person",
+    },
+    publisher: {
+      "@type": "Person",
+      "@id": "https://shahriarkh.com/#person",
+    },
+    inLanguage: "en",
+  }}
+/>
 
-<!-- ⁙ ▨ ◤ ⨕ -->
 <BaseLayout>
   <div class=`doodle-border ${css.note} text speckled-white`>
     {

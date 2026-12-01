@@ -1,9 +1,34 @@
 ---
-import BaseLayout from "../components/@layouts/base.astro";
+import BaseLayout from "@/components/@layouts/base.astro";
 import css from "./index.module.css";
+import { AstroSeo } from "@lexingtonthemes/seo";
 ---
 
+<AstroSeo
+  title="Shahriar Khalvati"
+  description="Developer by Profession, Artist by Passion."
+  canonical="https://shahriarkh.com/notes/"
+  jsonLd={[
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      name: "Shahriar Khalvati",
+      url: "https://shahriarkh.com",
+      description: "Developer by Profession, Artist by Passion",
+      jobTitle: "Head of Technology",
+      "@id": "https://shahriarkh.com/#person",
+      sameAs: [
+        "https://github.com/shahriarkh",
+        "https://linkedin.com/in/shahriarkh",
+        "https://instagram.com/shahriar_kh",
+        "https://youtube.com/shahriarkh",
+      ],
+    },
+  ]}
+/>
+
 <BaseLayout>
+  <AstroSeo title="Shahriar Khalvati" />
   <section class={css.intro}>
     <h1>Shahriar Khalvati</h1>
     <!-- <span class={css.light}></span> -->

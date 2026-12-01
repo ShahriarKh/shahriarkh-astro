@@ -1,0 +1,8 @@
+---
+const { title, color } = Astro.props;
+import css from "./Quote.module.css";
+---
+
+<div class={`doodle ${css.quote}`}>
+  <slot />
+</div>

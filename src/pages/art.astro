@@ -1,6 +1,8 @@
 ---
 // import ImageTiles from "../components/art/ImageTiles.astro";
-import PageLayout from "../components/@layouts/page/page.astro";
+import PageLayout from "@/components/@layouts/page/page.astro";
+import { AstroSeo } from "@lexingtonthemes/seo";
+
 import css from "./art.module.css";
 
 // const images = import.meta.glob("/src/assets/gallery/*.{jpg,png,webp}", {
@@ -8,7 +10,10 @@ import css from "./art.module.css";
 // });
 ---
 
-<title>Shahriar's Art</title>
+<AstroSeo
+  title="Shahriar Khalvati's Art"
+  canonical={`https://shahriarkh.com/art`}
+/>
 
 <PageLayout title="Art">
   <p class={css.text}>
