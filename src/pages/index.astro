@@ -1,9 +1,9 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import css from "../components/index.module.css";
+import BaseLayout from "../components/@layouts/base.astro";
+import css from "./index.module.css";
 ---
 
-<Layout>
+<BaseLayout>
   <section class={css.intro}>
     <h1>Shahriar Khalvati</h1>
     <!-- <span class={css.light}></span> -->
@@ -12,4 +12,4 @@ import css from "../components/index.module.css";
       <span class={css.artist + " highlight"}>Artist by Passion</span>
     </h2>
   </section>
-</Layout>
+</BaseLayout>

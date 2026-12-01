@@ -1,10 +1,10 @@
 ---
 import NoteCard from "../components/NoteCard/NoteCard.astro";
-import PageLayout from "../layouts/SimplePageLayout.astro";
+import PageLayout from "../components/@layouts/page/page.astro";
 import { getCollection } from "astro:content";
 
 const notes = await getCollection("notes");
-notes.sort((a, b) => b.data.order - a.data.order);
+// notes.sort((a, b) => b.data.order - a.data.order);
 // , ({ data }) => data.draft !== true);
 
 // I have a bunch of drafts that I haven't published yet. <br />

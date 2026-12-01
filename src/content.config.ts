@@ -13,8 +13,6 @@ const notes = defineCollection({
     image: z.string().optional(),
     tags: z.array(z.string()).optional(),
     summary: z.string().optional(),
-    order: z.number(),
-    // draft: z.boolean().default(false),
   }),
 });
 

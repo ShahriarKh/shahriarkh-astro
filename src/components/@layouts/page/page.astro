@@ -1,0 +1,13 @@
+---
+import BaseLayout from "../base.astro";
+const props = Astro.props;
+// const { title, description, image, tags } = frontmatter;
+import css from "./page.module.css";
+---
+
+<BaseLayout>
+  <div class={css.layout}>
+    <h1>{props.title}</h1>
+    <slot />
+  </div>
+</BaseLayout>
