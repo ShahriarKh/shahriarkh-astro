@@ -16,7 +16,7 @@ He didn't mean opposing the stakeholders' idea, but rather to change the busines
 
 🏖 No new database tables, no new pages in the dashboard, no new documentation about how our "simple" refund system works, no headaches for employees, and no unforeseen bugs, just by deciding not to do something.
 
-The moral of the story here is, just because you (& your team) can implement things and just because you can offer different levels of customization, doesn't mean you should. No stakeholder will reject a customization or an option; we all like extra options! Suggesting them will create a lot of new tasks in your project management app, and delay the launch unnecessarily.
+The moral of the story here is, <mark>just because you (& your team) can implement things and just because you can offer different levels of customization, doesn't mean you should</mark>. No stakeholder will reject a customization or an option; we all like extra options! Suggesting them will create a lot of new tasks in your project management app, and delay the launch unnecessarily.
 
 I’m not encouraging you to slack off, but focus on delivering the product with a strong core, something that satisfies the stakeholders, and then start working on special features - only if needed.
 
