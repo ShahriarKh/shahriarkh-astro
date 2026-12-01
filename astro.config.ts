@@ -1,4 +1,5 @@
 import { defineConfig } from "astro/config";
+import sitemap from "@astrojs/sitemap";
 
 import expressiveCode from "astro-expressive-code";
 
@@ -9,6 +10,7 @@ export default defineConfig({
     enabled: false,
   },
   integrations: [
+    sitemap(),
     expressiveCode({
       themes: ["dark-plus"],
       // "github-dark-dimmed", laserwave, poimanders
