@@ -22,7 +22,7 @@
 }
 
 html {
-  font-size: 17px;
+  font-size: 18px;
   color-scheme: dark;
   accent-color: var(--accent);
 }
@@ -129,10 +129,10 @@ a {
 
 .highlight,
 .highlight-hover:hover {
-  background-color: hsl(from var(--accent) h s l / 50%);
+  background-color: hsl(from var(--accent) h s l / 25%);
 
   &:before {
-    background-color: hsl(from var(--accent) h s l / 70%);
+    background-color: hsl(from var(--accent) h s l / 45%);
   }
 }
 

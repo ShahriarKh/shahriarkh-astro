@@ -1,0 +1,13 @@
+.grid {
+  list-style-type: none;
+  columns: 260px;
+  column-gap: 16px;
+  width: 100%; /* make sure it fills its parent */
+}
+
+.grid > * {
+  break-inside: avoid;
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 16px;
+}

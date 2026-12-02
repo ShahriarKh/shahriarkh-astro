@@ -7,6 +7,6 @@ const { date, slug, title, summary } = Astro.props;
 <a href={`/notes/${slug}`}>
   <div class={css.box + " doodle-border"}>
     <h3 class={css.title}>{title}</h3>
-    <p class={css.summary}>{summary}</p>
+    {summary && <p class={css.summary}>{summary}</p>}
   </div>
 </a>
